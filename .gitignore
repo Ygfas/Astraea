@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# downloaded card sources (recreate with npm run fetch:cards:github)
+/assets/cards-source/
+/assets/cards-source-github/
